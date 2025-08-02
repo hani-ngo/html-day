@@ -1,0 +1,94 @@
+@font-face {
+    font-family: 'comic-sans';
+    src: url(fonts/comic-sans/ComicSansMS3.ttf) format("truetype");
+}
+
+* {
+    font-family: 'comic-sans';
+}
+body {
+    background-image: url("photos/Screenshot 2025-08-02 at 14.36.51.png");
+    background-position: center;
+    background-size: 10%;
+}
+
+.title-div {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+.site-title {
+    margin-top: -60px;
+    font-size: 300px;
+    color: blue;
+    font-weight: normal;
+    letter-spacing: -80px;
+}
+
+.site-title-second {
+    margin-top: -370px;
+    font-size: 70px;
+    font-weight: normal;
+    color: red;
+    background-color: rgb(223, 226, 231);
+    border-radius: 20px;
+    padding: 6px;
+    letter-spacing: -4px;
+}
+
+.site-title-second:hover {
+    margin-top: -370px;
+    font-size: 70px;
+    font-weight: normal;
+    color: rgb(223, 226, 231);
+    background-color: rgb(223, 226, 231);
+    border-radius: 20px;
+    border-style: dotted;
+    border-width: 1px;
+    border-color: blue;
+    padding: 6px;
+    letter-spacing: -4px;
+    cursor: pointer;
+}
+
+.kappa-div{
+    width: fit-content;
+    height: fit-content;
+    background-color: rgb(223, 226, 231);
+    border-radius: 20px;
+    margin: 40px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.kappa-img{
+    width: 600px;
+    height: auto;
+}
+
+.kappa-text{
+    width: 500px;
+    text-align: justify;
+    filter: blur(4px);
+}
+
+.kappa-img:hover{
+    filter: blur(20px);
+}
+
+.kappa-text:hover{
+    width: 500px;
+    text-align: justify;
+    filter: none;
+}
+
+.memory-card-div{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
